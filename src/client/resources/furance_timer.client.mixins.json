@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "furnace.timer.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+      "AbstractFurnaceScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
